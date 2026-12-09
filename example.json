@@ -1,0 +1,27 @@
+{
+  "slug": "brief-interview",
+  "name": "Client Brief Interviewer",
+  "goal": "Find the first missing client requirement or hand back a complete brief.",
+  "input": {
+    "brief": {
+      "audience": "US carriers",
+      "goal": "Book demos",
+      "deadline": ""
+    },
+    "questions": {
+      "goal": "What should the site achieve?",
+      "audience": "Who will use it?",
+      "deadline": "When should it launch?"
+    }
+  },
+  "alternative": {
+    "brief": {
+      "audience": "US carriers",
+      "goal": "Book demos",
+      "deadline": "January 20"
+    }
+  },
+  "tool": "Inspect brief completeness",
+  "sector": "Agency operations",
+  "columns": {}
+}

@@ -1,0 +1,12 @@
+{
+  "brief": {
+    "audience": "US carriers",
+    "goal": "Book demos",
+    "deadline": ""
+  },
+  "questions": {
+    "goal": "What should the site achieve?",
+    "audience": "Who will use it?",
+    "deadline": "When should it launch?"
+  }
+}
